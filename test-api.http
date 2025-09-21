@@ -1,0 +1,16 @@
+### Teste da API da Escola do Chavito - Professor Girafales
+
+### 1. Verificar se a API está funcionando
+GET http://localhost:3000/
+
+### 2. Obter horas dos professores
+GET http://localhost:3000/api/professors/hours
+
+### 3. Obter horários das salas (apenas ocupados)
+GET http://localhost:3000/api/professors/rooms/schedules
+
+### 4. Obter horários disponíveis das salas (livres e ocupados)
+GET http://localhost:3000/api/professors/rooms/available
+
+### 5. Teste de endpoint inexistente (deve retornar 404)
+GET http://localhost:3000/api/professors/invalid
